@@ -1,4 +1,4 @@
-\# Traceability note
+# Traceability note
 
 | Field | Value |
 
