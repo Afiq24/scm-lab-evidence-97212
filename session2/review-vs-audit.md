@@ -1,0 +1,2 @@
+A code review is a normal checking from collaborators to review the code and check if it satisfy the acceptance criteria from the issue raised. While FCA or PCA is a well documented audit to confirm if the finished product satisfy it project specifications or requirement. My pull request only focus on changing a few line from the traceability-note.md but an FCA forces an audit of all the project specifications and requirement before the project release.
+
