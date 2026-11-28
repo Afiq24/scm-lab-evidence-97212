@@ -14,4 +14,4 @@ Remote: An online copy of your repo which allow collab and online backup.
 Push/Pull/Clone: Commands for controlling your repo
 Clone - Copy exactly a repo to your repo
 Pull - Pull the latest commit or changes from remote
-Push - upload your commit to the online repo
+Push - upload your commit to online repo
